@@ -1,0 +1,23 @@
+.contenido {
+  display: grid;
+  grid-template-areas:
+    'cabecera'
+    'cuerpo'
+    'pie';
+  grid-template-rows: auto 1fr auto;
+  flex: 1;
+  margin: 1rem;
+}
+
+.cabecera {
+  grid-area: cabecera;
+}
+
+.cuerpo {
+  grid-area: cuerpo;
+}
+
+.pie {
+  grid-area: pie;
+  text-align: center;
+}

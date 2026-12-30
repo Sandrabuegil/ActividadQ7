@@ -1,8 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
+import { Header } from './components/header/header';
+import { Inicio } from './pages/inicio/inicio';
+import { NuevaTarea } from './pages/nueva-tarea/nueva-tarea';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, RouterLink, Header, Inicio, NuevaTarea],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

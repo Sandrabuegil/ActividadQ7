@@ -1,0 +1,55 @@
+<section class="nueva-tarea">
+    <h2>Crear una nueva tarea</h2>
+    <form class="formulario" action="">
+        <div class="tarea">
+            <label for="nombre-tarea">Nombre tarea:</label>
+            <input type="text" name="nombre-tarea" id="nombre-tarea">
+        </div>
+
+        <div class="fecha-inicio">
+            <label for="fecha-inicio">Fecha inicio:</label>
+            <input type="date" name="fecha-inicio" id="fecha-inicio">
+        </div>
+
+        <div class="fecha-fin">
+            <label for="fecha-fin">Fecha fin:</label>
+            <input type="date" name="fecha-fin" id="fecha-fin">
+        </div>
+
+        <div class="prioridad">
+            <label for="prioridad">Prioridad:</label>
+            <label class="label-checkbox">
+                <input type="checkbox" name="prioridad" value="alta">
+                Alta
+            </label>
+            <label class="label-checkbox">
+                <input type="checkbox" name="prioridad" value="media">
+                Media
+            </label>
+            <label class="label-checkbox">
+                <input type="checkbox" name="prioridad" value="baja">
+                Baja
+            </label>
+        </div>
+
+        <div class="estado">
+            <label for="estadp">Estado:</label>
+            <select name="estado" id="estado">
+                <option value="pendientee">Pendiente</option>
+                <option value="proceso">En proceso</option>
+                <option value="finalizado">Finalizado</option>
+            </select>
+        </div>
+
+        <div class="descripcion">
+            <label for="descripcion">Descripción:</label>
+            <textarea name="descripcion" id="descripcion"
+                placeholder="Escribe aquí una breve descripción..."></textarea>
+        </div>
+
+        <div class="buttons">
+            <button matButton="filled">Crear</button>
+            <button matButton="filled">Limpiar</button>
+        </div>
+    </form>
+</section>

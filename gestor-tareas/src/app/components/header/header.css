@@ -1,0 +1,35 @@
+.header {
+  margin-bottom: 2rem;
+}
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 1rem;
+    padding-inline: 5rem;
+    border: 2px solid black;
+    margin-bottom: 1rem;    
+}
+
+.menu {
+ border: 2px solid black;
+ padding: 1rem;
+ padding-inline: 5rem;
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+}
+
+.logo-tareas {
+  width: 60px;
+}
+
+.icono-usuario {
+  width: 20px;
+}
+
+.activo {
+  font-weight: bold;
+}

@@ -1,0 +1,53 @@
+.main-inicio {
+    text-align: center;
+}
+
+.contenido-tareas {
+    margin-top: 2rem;
+}
+
+.contenido-tareas > p {
+    text-align: left;
+    padding: 0 1rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.tareas-hoy {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Misma altura exacta para ambos */
+    flex-wrap: wrap;      /* Baja la tabla si el zoom reduce mucho el ancho */
+    gap: 1rem;
+    padding: 0 1rem;
+    margin-bottom: 2rem;
+}
+
+.calendario {
+    box-sizing: border-box;
+    flex: 0 1 360px;
+    border: 2px solid black;
+    padding: 1rem;
+    min-height: 50vh;
+    overflow: auto;
+}
+
+.tabla-tareas {
+    box-sizing: border-box;
+    flex: 1 1 420px;
+    border: 2px solid black;
+    padding: 1rem;
+    min-height: 50vh;
+    overflow: auto;
+}
+
+.tarjetas-todo {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.frase-motivadora {
+    margin-bottom: 2rem;
+}
